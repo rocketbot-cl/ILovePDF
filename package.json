@@ -125,9 +125,9 @@
         "pr": "Imagem para PDF"
       },
       "description": {
-        "en": "Converts an image file to a PDF file",
-        "es": "Convierte un archivo de imagen a un archivo PDF",
-        "pr": "Converte um arquivo de imagem em um arquivo PDF"
+        "en": "Converts one or more image files to a PDF file. The image can come from a file, a folder or a list of URLs.",
+        "es": "Convierte uno o más archivos de imagen a un archivo PDF. La imagen puede venir de un archivo, una carpeta o una lista de URLs.",
+        "pr": "Converte um ou mais arquivos de imagem em um arquivo PDF. A imagem pode provir de um ficheiro, de uma pasta ou de uma lista de URLs."
       },
       "form": {
         "css": "modal-lg",
@@ -275,9 +275,9 @@
         "pr": "Office para PDF"
       },
       "description": {
-        "en": "Converts Office documents to PDF",
-        "es": "Convierte documentos de Office a PDF",
-        "pr": "Converte documentos do Office em PDF"
+        "en": "Converts an Office document to PDF. The document can come from a file, a folder or a list of URLs.",
+        "es": "Convierte un documento de Office a PDF. El documento puede venir de un archivo, una carpeta o una lista de URLs.",
+        "pr": "Converte a documento do Office em PDF. El documento pode provir de um ficheiro, de uma pasta ou de uma lista de URLs."
       },
       "form": {
         "css": "modal-lg",
@@ -310,7 +310,7 @@
               "pr": "http://example.com/doc.docx"
             },
             "description": {
-              "en": "URL of the document",
+              "en": "URL of a document",
               "es": "URL del documento",
               "pr": "URL do documento"
             },
@@ -405,9 +405,9 @@
         "pr": "PDF para JPG"
       },
       "description": {
-        "en": "Extract images from PDF or convert to JPG",
-        "es": "Extrae imágenes de PDF o convierte a JPG",
-        "pr": "Extraia imagens de PDF ou converta para JPG"
+        "en": "Convert PDF to JPG. The PDF can come from a file, a folder or a list of URLs.",
+        "es": "Convierte PDF a JPG. El PDF puede venir de un archivo, una carpeta o una lista de URLs.",
+        "pr": "Converta PDF para JPG. O PDF pode provir de um ficheiro, de uma pasta ou de uma lista de URLs."
       },
       "form": {
         "css": "modal-lg",
@@ -556,9 +556,9 @@
         "pr": "HTML para PDF"
       },
       "description": {
-        "en": "Convert HTML content or URL to PDF",
-        "es": "Convierte contenido HTML o URL a PDF",
-        "pr": "Converta conteúdo HTML ou URL em PDF"
+        "en": "Convert HTML content from an URL to PDF",
+        "es": "Convierte contenido HTML de una URL a PDF",
+        "pr": "Converta conteúdo HTML de um URL em PDF"
       },
       "form": {
         "css": "modal-lg",
@@ -666,9 +666,9 @@
         "pr": "OCR PDF"
       },
       "description": {
-        "en": "Convert scanned PDF to searchable PDF",
-        "es": "Convierte un PDF escaneado a un PDF buscable",
-        "pr": "Converta PDF digitalizado em PDF pesquisável"
+        "en": "Convert one or more scanned PDFs to searchable PDF. The PDF can come from a file, a folder or a list of URLs.",
+        "es": "Convierte uno o mas PDF escaneado a un PDF buscable. El PDF puede venir de un archivo, una carpeta o una lista de URLs.",
+        "pr": "Converta um ou mais PDF digitalizado em PDF pesquisável. O PDF pode provir de um ficheiro, de uma pasta ou de uma lista de URLs."
       },
       "form": {
         "css": "modal-lg",
@@ -817,9 +817,9 @@
         "pr": "Comprimir PDF"
       },
       "description": {
-        "en": "Reduce PDF file size",
-        "es": "Reduce el tamaño de un archivo PDF",
-        "pr": "Reduza o tamanho do arquivo PDF"
+        "en": "Reduce PDF file size. The PDF can come from a file, a folder or a list of URLs.",
+        "es": "Reduce el tamaño de un archivo PDF. El PDF puede venir de un archivo, una carpeta o una lista de URLs.",
+        "pr": "Reduza o tamanho do arquivo PDF O PDF pode provir de um ficheiro, de uma pasta ou de uma lista de URLs."
       },
       "form": {
         "css": "modal-lg",
@@ -1002,9 +1002,9 @@
         "pr": "Dividir PDF"
       },
       "description": {
-        "en": "Split a PDF file by ranges or fixed parts",
-        "es": "Divide un archivo PDF por rangos o partes fijas",
-        "pr": "Divida um arquivo PDF por intervalos ou partes fixas"
+        "en": "Split a PDF file by ranges or fixed parts. The PDF can come from a file, a folder or a list of URLs.",
+        "es": "Divide un archivo PDF por rangos o partes fijas. El PDF puede venir de un archivo, una carpeta o una lista de URLs.",
+        "pr": "Divida um arquivo PDF por intervalos ou partes fixas. O PDF pode provir de um ficheiro, de uma pasta ou de uma lista de URLs."
       },
       "form": {
         "css": "modal-lg",

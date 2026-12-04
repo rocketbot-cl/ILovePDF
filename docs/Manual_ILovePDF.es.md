@@ -8,7 +8,7 @@ Este módulo te permite trabajar con la API de ILovePDF
 
 *Read this in other languages: [English](Manual_ILovePDF.md), [Português](Manual_ILovePDF.pr.md), [Español](Manual_ILovePDF.es.md)*
   
-![banner](imgs/Banner_ILovePDF.png o jpg)
+![banner](imgs/Banner_ILovePDF.jpg)
 ## Como instalar este módulo
   
 Para instalar el módulo en Rocketbot Studio, se puede hacer de dos formas:
